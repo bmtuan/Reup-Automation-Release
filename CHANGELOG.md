@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.1 — 2026-12-04
+
+- Thêm âm thanh: thêm tuỳ chọn **Chỉ giữ video từ X lượt xem** (mặc định 10.000, có thể chỉnh) ở bước Quét video. Bảng video hiện thêm số lượt xem.
+
 ## v0.4.0 — 2026-12-03
 
 Phiên bản mới được xây dựng lại hoàn toàn trên nền tảng mới, giao diện và cách dùng giữ nguyên như cũ.
