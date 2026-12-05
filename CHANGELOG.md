@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.2 — 2026-12-05
+
+- Thêm âm thanh: sửa bộ lọc **Chỉ giữ video từ X lượt xem** — trước đây mọi video bị coi là 0 lượt xem nên bị loại hết.
+
 ## v0.4.1 — 2026-12-04
 
 - Thêm âm thanh: thêm tuỳ chọn **Chỉ giữ video từ X lượt xem** (mặc định 10.000, có thể chỉnh) ở bước Quét video. Bảng video hiện thêm số lượt xem.
