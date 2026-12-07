@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.3 — 2026-12-07
+
+- Thêm âm thanh: bộ lọc lượt xem nay tính theo **lượt xem trong 48 giờ gần nhất** (số Thời gian thực của Studio) thay cho tổng lượt xem. Ngưỡng mặc định 1.000, mỗi video hiển thị kèm lượt xem 48h.
+- Thêm âm thanh: câu tổng kết sau khi quét báo rõ kênh nào bị lỗi (ví dụ cookie hết hạn) thay vì chỉ báo không tìm thấy video.
+
 ## v0.4.2 — 2026-12-05
 
 - Thêm âm thanh: sửa bộ lọc **Chỉ giữ video từ X lượt xem** — trước đây mọi video bị coi là 0 lượt xem nên bị loại hết.
