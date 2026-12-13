@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.4 — 2026-12-13
+
+- Lên lịch: sửa lỗi không tạo được thumbnail bằng Flow ("app không gửi RPC") sau khi Google Flow đổi cách sinh ảnh. Model ảnh mặc định nay là **Nano Banana 3**, hết lượt thì tự chuyển sang Nano Banana 2.1 rồi 2 Lite.
+- Lên lịch: AI viết tiêu đề / mô tả tự gọi lại khi model dùng hết token lúc suy luận, và báo rõ lý do nếu vẫn không viết xong thay vì báo "Phản hồi AI không đúng định dạng".
+
 ## v0.4.3 — 2026-12-07
 
 - Thêm âm thanh: bộ lọc lượt xem nay tính theo **lượt xem trong 48 giờ gần nhất** (số Thời gian thực của Studio) thay cho tổng lượt xem. Ngưỡng mặc định 1.000, mỗi video hiển thị kèm lượt xem 48h.
