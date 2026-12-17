@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.5 — 2026-12-17
+
+- Lên lịch: tạo thumbnail bằng **ChatGPT**. Khi bật "Tạo thumbnail" có thêm ô chọn công cụ vẽ ảnh (Google Flow hoặc ChatGPT); cả hai kiểu "Prompt từ tiêu đề" và "Giống ảnh Google" đều dùng được với ChatGPT.
+- Tài khoản: thêm tab **Tài khoản AI** chứa tài khoản Flow và tài khoản ChatGPT, tách khỏi danh sách kênh YouTube. Thêm tài khoản ChatGPT bằng cách đăng nhập trong cửa sổ Chrome app mở ra rồi đóng cửa sổ đó. Có nhiều tài khoản thì app dùng xoay vòng, tự bỏ qua tài khoản vừa hết lượt tạo ảnh.
+
 ## v0.4.4 — 2026-12-13
 
 - Lên lịch: sửa lỗi không tạo được thumbnail bằng Flow ("app không gửi RPC") sau khi Google Flow đổi cách sinh ảnh. Model ảnh mặc định nay là **Nano Banana 3**, hết lượt thì tự chuyển sang Nano Banana 2.1 rồi 2 Lite.
