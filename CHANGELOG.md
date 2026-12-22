@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.6 — 2026-12-22
+
+- License: sửa lỗi bị văng key mỗi lần bật VPN (fake IP) hoặc đổi mạng Wi-Fi ↔ dây. App nay ghi nhớ mã máy lúc kích hoạt nên không còn bị tính thành thiết bị mới. Lần đầu mở sau khi cập nhật nên tắt VPN.
+
 ## v0.4.5 — 2026-12-17
 
 - Lên lịch: tạo thumbnail bằng **ChatGPT**. Khi bật "Tạo thumbnail" có thêm ô chọn công cụ vẽ ảnh (Google Flow hoặc ChatGPT); cả hai kiểu "Prompt từ tiêu đề" và "Giống ảnh Google" đều dùng được với ChatGPT.
