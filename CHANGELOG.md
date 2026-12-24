@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.7 — 2026-12-24
+
+- Kênh: sửa lỗi cookie hết hạn sau khoảng 2 giờ (Google bắt đầu gắn phiên đăng nhập với trình duyệt từ 18/12). Sau khi cập nhật cần **quét lại tài khoản một lần** để lấy cookie mới. Các kênh cùng một tài khoản nay dùng chung bộ cookie mới nhất, làm mới một kênh không còn khiến kênh khác báo hết hạn.
+
 ## v0.4.6 — 2026-12-22
 
 - License: sửa lỗi bị văng key mỗi lần bật VPN (fake IP) hoặc đổi mạng Wi-Fi ↔ dây. App nay ghi nhớ mã máy lúc kích hoạt nên không còn bị tính thành thiết bị mới. Lần đầu mở sau khi cập nhật nên tắt VPN.
