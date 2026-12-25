@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.8 — 2026-12-25
+
+- Thêm âm thanh: thêm tab **Lịch tự động**. Tạo lịch cho cả nhóm kênh hoặc từng kênh, chạy theo tần suất (ví dụ 4 giờ 1 lần) hoặc vào giờ cố định mỗi ngày (ví dụ 06:00 và 20:00). Mỗi lịch có cấu hình riêng; danh sách lịch cho bật/tắt, chạy ngay, dừng, sửa, xóa và xem kết quả lượt gần nhất. Lịch chỉ chạy khi app đang mở, lượt bị lỡ được chạy bù một lần khi mở lại app.
+- Thêm âm thanh: khi "Chạy từng kênh", kênh quét bị lỗi (ví dụ cookie hết hạn) nay được ghi rõ trong dòng kết quả của kênh đó.
+
 ## v0.4.7 — 2026-12-24
 
 - Kênh: sửa lỗi cookie hết hạn sau khoảng 2 giờ (Google bắt đầu gắn phiên đăng nhập với trình duyệt từ 18/12). Sau khi cập nhật cần **quét lại tài khoản một lần** để lấy cookie mới. Các kênh cùng một tài khoản nay dùng chung bộ cookie mới nhất, làm mới một kênh không còn khiến kênh khác báo hết hạn.
